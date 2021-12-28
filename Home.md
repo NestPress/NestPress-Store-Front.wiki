@@ -1,4 +1,4 @@
-Welcome to the NestPress Store Front wiki!
+# Welcome to the NestPress Store Front wiki!
 
 1. [Installation](https://github.com/NestPress/Voidless-Store-Front/wiki/1.-Installation)
 1. [Pages](https://github.com/NestPress/Voidless-Store-Front/wiki/2.-Pages)
