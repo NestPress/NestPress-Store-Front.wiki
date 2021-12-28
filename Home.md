@@ -7,7 +7,7 @@
 1. [Forms](https://github.com/NestPress/Voidless-Store-Front/wiki/5.-Forms)
 1. [Queries](https://github.com/NestPress/Voidless-Store-Front/wiki/6.-Queries)
 1. [Actions system](https://github.com/NestPress/Voidless-Store-Front/wiki/7.-Actions-system)
-1. [Modding app](https://github.com/NestPress/Voidless-Store-Front/wiki/7.-Modding-app)
+1. [Modding app](https://github.com/NestPress/Voidless-Store-Front/wiki/8.-Modding-app)
 
 
 
